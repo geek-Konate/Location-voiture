@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="">
+  <head>
+    <meta charset="utf-8">
+    <title>Lambourguini</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/3010b1eaf1.js" crossorigin="anonymous"></script>
+  </head>
+  <body>
+    <header>
+
+
+      <div class="logo">
+        <p><span>Lambourguini</span>Cars</p>
+      </div>
+      <ul class="menu">
+        <li><a href="#home">Acceuil</a></li>
+        <li><a href="#cars">Vehicules</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="login_btn">LOGIN</button>
+    </header>
+    <main>
+
+      <section class="intro">
+        <div class="left">
+          <h1>Buy <span>Your Car</span> Cheaper From <br> Us</h1>
+          <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Odit doloremque earum, totam laudantium dolor voluptatum fugiat. Odio doloribus nostrum harum corporis. Natus omnis deleniti reiciendis illum maxime necessitatibus accusantium esse.</p>
+          <a href="#">BUY NOW</a>
+        </div>
+        <div class="right">
+          <img src="images/img1.png" alt="Lambourguini Image">
+        </div>
+      </section>
+      <section class="produits">
+        <h1>Nos Produits</h1>
+         <!-- This section can be filled with product details -->
+        
+
+        <div class="produits-card">
+          <div class="produit">
+            <img src="images/car4.jpg" alt="Produit 4">
+            <h2>Produit 4</h2>
+            <p>Description du produit 4.</p>
+            <a href="#">Detail</a>
+            <a href="#">Acheter</a>
+          </div>
+
+          <div class="produit">
+            <img src="images/car2.jpg" alt="Produit 2">
+            <h2>Produit 2</h2>
+            <p>Description du produit 2.</p>
+            <a href="#">Detail</a>
+            <a href="#">Acheter</a>
+          </div>
+          <div class="produit">
+            <img src="images/car6.jpg" alt="Produit 3">
+            <h2>Produit 3</h2>
+            <p>Description du produit 3.</p>
+            <a href="#">Detail</a>
+            <a href="#">Acheter</a>
+          </div>
+        </div>
+
+        <div class="produits-card">
+          <div class="produit">
+            <img src="images/car1.jpg" alt="Produit 4">
+            <h2>Produit 4</h2>
+            <p>Description du produit 4.</p>
+            <a href="#">Detail</a>
+            <a href="#">Acheter</a>
+          </div>
+
+          <div class="produit">
+            <img src="images/car2.jpg" alt="Produit 2">
+            <h2>Produit 2</h2>
+            <p>Description du produit 2.</p>
+            <a href="#">Detail</a>
+            <a href="#">Acheter</a>
+          </div>
+          <div class="produit">
+            <img src="images/car3.jpg" alt="Produit 3">
+            <h2>Produit 3</h2>
+            <p>Description du produit 3.</p>
+            <a href="#">Detail</a>
+            <a href="#">Acheter</a>
+          </div>
+        </div>
+        
+      </section>
+      <section class="services">
+        <h1>Nos Services</h1>
+        <div class="services-card">
+          <div class="service">
+            <i class="fa-solid fa-screwdriver-wrench"></i>
+            <h2>Service 1</h2>
+            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Consequuntur, a non. Vitae voluptatum aperiam perferendis nobis sed et neque nostrum voluptas necessitatibus, consequatur officia iste, atque similique ratione. Maiores, voluptatum.</p>
+            <a href="#">Lien vers le service</a>
+          </div>
+
+          <div class="service">
+            <i class="fa-solid fa-wrench"></i>
+            <h2>Service 2</h2>
+            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Consequuntur, a non. Vitae voluptatum aperiam perferendis nobis sed et neque nostrum voluptas necessitatibus, consequatur officia iste, atque similique ratione. Maiores, voluptatum.</p>
+            <a href="#">Lien vers le service</a>
+          </div>
+          <div class="service">
+            <i class="fa-solid fa-car"></i>
+            <h2>Service 3</h2>
+            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Consequuntur, a non. Vitae voluptatum aperiam perferendis nobis sed et neque nostrum voluptas necessitatibus, consequatur officia iste, atque similique ratione. Maiores, voluptatum.</p>
+            <a href="#">Lien vers le service</a>
+          </div>
+        </div>
+      </section>
+      <section id="contact">
+    <h1 class="section_title">Nous Contacter</h1> <!-- Titre corrigé -->
+    
+    <div class="contact_container"> <!-- Renommage plus clair -->
+        <div class="map_container">
+            <h3>Notre Adresse</h3>
+            <div class="map_wrapper">
+                <!-- iframe responsive -->
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d10499.966567606692!2d2.285747998068967!3d48.85836977022069!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47e66e2964e34e2d%3A0x8ddca9ee380ef7e0!2sTour%20Eiffel!5e0!3m2!1sfr!2sfr!4v1644955637071!5m2!1sfr!2sfr" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+        </div>
+
+        <div class="contact_form">
+            <h3>Envoyer un message</h3>
+            <form action="/envoyer-message" method="POST"> <!-- Action réelle -->
+                <input type="text" name="nom" placeholder="Nom" required>
+                <input type="email" name="email" placeholder="Adresse Mail" required>
+                <input type="text" name="objet" placeholder="Objet">
+                <textarea name="message" cols="30" rows="10" placeholder="Message" required></textarea>
+                <button type="submit">Envoyer</button> <!-- Meilleur que input -->
+            </form>
+        </div>
+    </div>
+</section>
+        </div>
+    </main>
+    <footer>
+      <footer class="site-footer">
+    <div class="footer-container">
+        <!-- Colonne 1 : Logo et description -->
+        <div class="footer-col">
+            <h3>Agence Lafia</h3>
+            <p>Votre partenaire pour des solutions digitales innovantes et créatives.</p>
+            <div class="social-links">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+        </div>
+
+        <!-- Colonne 2 : Liens rapides -->
+        <div class="footer-col">
+            <h4>Liens rapides</h4>
+            <ul>
+                <li><a href="#home">Accueil</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#projects">Projets</a></li>
+                <li><a href="#blog">Blog</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+
+        <!-- Colonne 3 : Services -->
+        <div class="footer-col">
+            <h4>Nos Services</h4>
+            <ul>
+                <li><a href="#">Développement Web</a></li>
+                <li><a href="#">Design UI/UX</a></li>
+                <li><a href="#">Marketing Digital</a></li>
+                <li><a href="#">Stratégie Branding</a></li>
+            </ul>
+        </div>
+
+        <!-- Colonne 4 : Contact -->
+        <div class="footer-col">
+            <h4>Contactez-nous</h4>
+            <ul class="contact-info">
+                <li><i class="fas fa-map-marker-alt"></i> 123 Rue Example, Paris</li>
+                <li><i class="fas fa-phone"></i> +33 1 23 45 67 89</li>
+                <li><i class="fas fa-envelope"></i> contact@agencelafia.com</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Copyright -->
+    <div class="copyright">
+        <p>&copy; 2023 Agence Lafia. Tous droits réservés.</p>
+    </div>
+</footer>
+
+<style>
+    /* Styles du footer - À ajouter à votre CSS existant */
+    .site-footer {
+        background-color: #2c3e50;
+        color: #fff;
+        padding: 50px 0 20px;
+        font-size: 14px;
+    }
+
+    .footer-container {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 30px;
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 20px;
+    }
+
+    .footer-col {
+        margin-bottom: 30px;
+    }
+
+    .footer-col h3,
+    .footer-col h4 {
+        color: #ffa500;
+        margin-bottom: 20px;
+        font-size: 18px;
+    }
+
+    .footer-col p {
+        margin-bottom: 20px;
+        line-height: 1.6;
+    }
+
+    .footer-col ul {
+        list-style: none;
+    }
+
+    .footer-col ul li {
+        margin-bottom: 10px;
+    }
+
+    .footer-col ul li a {
+        color: #ecf0f1;
+        text-decoration: none;
+        transition: color 0.3s;
+    }
+
+    .footer-col ul li a:hover {
+        color: #ffa500;
+    }
+
+    .social-links {
+        display: flex;
+        gap: 15px;
+    }
+
+    .social-links a {
+        color: #fff;
+        background: rgba(255, 255, 255, 0.1);
+        width: 35px;
+        height: 35px;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        transition: all 0.3s;
+    }
+
+    .social-links a:hover {
+        background: #ffa500;
+        transform: translateY(-3px);
+    }
+
+    .contact-info li {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        margin-bottom: 15px;
+    }
+
+    .copyright {
+        text-align: center;
+        padding-top: 20px;
+        margin-top: 30px;
+        border-top: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    @media (max-width: 768px) {
+        .footer-container {
+            grid-template-columns: 1fr;
+            gap: 20px;
+        }
+    }
+</style>
+    </footer>
+  </body>
+</html>

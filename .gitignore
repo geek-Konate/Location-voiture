@@ -1,0 +1,40 @@
+# === TOUJOURS IGNORER ===
+.DS_Store           # Mac
+Thumbs.db           # Windows
+*.swp               # Vim/Neovim
+*~                  # Backup files
+
+# === MOTS DE PASSE/CLÉS ===
+.env                # Variables d'environnement
+.env.local
+.secret
+*.key
+*.pem
+*.cert
+
+# === LOGS ===
+*.log
+npm-debug.log*
+yarn-debug.log*
+
+# === BUILD ===
+/dist
+/build
+/out
+*.exe
+*.dll
+
+# === TEMPORAIRE ===
+*.tmp
+*.temp
+.cache/
+
+# === OS ===
+ehthumbs.db
+Desktop.ini
+._*
+
+# === IDE ===
+.vscode/
+.idea/
+*.sublime-*
